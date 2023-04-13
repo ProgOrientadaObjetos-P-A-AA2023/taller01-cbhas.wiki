@@ -1,0 +1,1 @@
+![Diagrama en blanco](https://user-images.githubusercontent.com/111542784/231839821-8b39d2ba-2b22-4ec9-a8ee-6b13f191a2be.png)
